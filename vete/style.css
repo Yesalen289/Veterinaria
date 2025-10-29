@@ -1,0 +1,70 @@
+/* -------------------------------------------------------------------------- */
+/* Estilos Base y Layout */
+/* -------------------------------------------------------------------------- */
+body {
+    /* Fondo con gradiente sutil para mejorar la estética */
+    background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+}
+
+/* Oculta las vistas secundarias inicialmente, controlado por JS */
+.view-content {
+    min-height: 400px; /* Asegura espacio mínimo para evitar saltos de layout */
+}
+
+/* -------------------------------------------------------------------------- */
+/* Estilos Específicos para Interacción */
+/* -------------------------------------------------------------------------- */
+
+/* Estilo para botones de navegación activos */
+.nav-button[data-view="clientes"].active {
+    color: #2563eb; /* blue-600 */
+    border-bottom-color: #2563eb;
+}
+.nav-button[data-view="mascotas"].active {
+    color: #2563eb; /* blue-600 */
+    border-bottom-color: #2563eb;
+}
+.nav-button:not(.active) {
+    border-bottom-color: transparent;
+    color: #6b7280; /* gray-500 */
+}
+
+/* Estilo para las filas de la tabla al pasar el mouse (mejor UX) */
+tbody tr:hover {
+    background-color: #f9fafb; /* gray-50 */
+    transition: background-color 0.1s ease;
+}
+
+/* Botones de acción en tablas */
+.action-btn {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-right: 0.5rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.2s;
+}
+
+.edit-btn {
+    background-color: #f59e0b; /* amber-500 */
+    color: white;
+}
+.edit-btn:hover {
+    background-color: #d97706; /* amber-600 */
+}
+
+.delete-btn {
+    background-color: #ef4444; /* red-500 */
+    color: white;
+}
+.delete-btn:hover {
+    background-color: #dc2626; /* red-600 */
+}
+
+.change-owner-btn {
+    background-color: #8b5cf6; /* violet-500 */
+    color: white;
+}
+.change-owner-btn:hover {
+    background-color: #7c3aed; /* violet-600 */
+}
